@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\adso-3278641-4t\\AdventureGraphQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|c:\\adso-3278641-4t\\adventuregraphql\\adventuregraphql.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|solutionrelative:adventuregraphql.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|c:\\adso-3278641-4t\\adventuregraphql\\adventuregraphql.api\\graphql\\mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|solutionrelative:adventuregraphql.api\\graphql\\mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|c:\\adso-3278641-4t\\adventuregraphql\\adventuregraphql.api\\graphql\\producttypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|solutionrelative:adventuregraphql.api\\graphql\\producttypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|c:\\adso-3278641-4t\\adventuregraphql\\adventuregraphql.api\\querry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|solutionrelative:adventuregraphql.api\\querry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|c:\\adso-3278641-4t\\adventuregraphql\\adventuregraphql.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FCBC4018-3398-6DC3-19B0-80939EA577DF}|AdventureGraphQL.Api\\AdventureGraphQL.Api.csproj|solutionrelative:adventuregraphql.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Mutation.cs",
+              "DocumentMoniker": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\GraphQL\\Mutation.cs",
+              "RelativeDocumentMoniker": "AdventureGraphQL.Api\\GraphQL\\Mutation.cs",
+              "ToolTip": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\GraphQL\\Mutation.cs",
+              "RelativeToolTip": "AdventureGraphQL.Api\\GraphQL\\Mutation.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T18:36:21.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductTypes.cs",
+              "DocumentMoniker": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\GraphQL\\ProductTypes.cs",
+              "RelativeDocumentMoniker": "AdventureGraphQL.Api\\GraphQL\\ProductTypes.cs",
+              "ToolTip": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\GraphQL\\ProductTypes.cs",
+              "RelativeToolTip": "AdventureGraphQL.Api\\GraphQL\\ProductTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T18:31:48.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Querry.cs",
+              "DocumentMoniker": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\Querry.cs",
+              "RelativeDocumentMoniker": "AdventureGraphQL.Api\\Querry.cs",
+              "ToolTip": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\Querry.cs",
+              "RelativeToolTip": "AdventureGraphQL.Api\\Querry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T17:57:10.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\Program.cs",
+              "RelativeDocumentMoniker": "AdventureGraphQL.Api\\Program.cs",
+              "ToolTip": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\Program.cs",
+              "RelativeToolTip": "AdventureGraphQL.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T16:55:42.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "AdventureGraphQL.Api\\appsettings.json",
+              "ToolTip": "C:\\adso-3278641-4t\\AdventureGraphQL\\AdventureGraphQL.Api\\appsettings.json",
+              "RelativeToolTip": "AdventureGraphQL.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-10T16:18:04.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
