@@ -1,28 +1,24 @@
 using AdventureGraphQL.Api.Data;
-
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1) DbContext como FACTORY agrupada: cada resolver obtiene su propia
-// instancia de contexto, evitando problemas de concurrencia.
 builder.Services.AddPooledDbContextFactory<AdventureWorksContext>(opt =>
-opt.UseSqlServer(builder.Configuration.GetConnectionString("AdventureWorks")));
+    opt.UseSqlServer(builder.Configuration.GetConnectionString("AdventureWorks")));
 
-// 2) Servidor GraphQL + capacidades
 builder.Services
-.AddGraphQLServer()
-.AddQueryType<Query>()
-.AddMutationType<Mutation>()
-.AddSubscriptionType<Subscription>()
-.AddInMemorySubscriptions()
-.RegisterDbContextFactory<AdventureWorksContext>()
-.AddProjections() // permite traducir la selección a SELECT eficientes
-.AddFiltering() // habilita where: { ... }
-.AddSorting(); // habilita order: { ... }
+    .AddGraphQLServer()
+    .AddQueryType<Query>()
+    .AddMutationType<Mutation>()
+    .AddSubscriptionType<Subscription>()
+    .AddInMemorySubscriptions()
+    .RegisterDbContextFactory<AdventureWorksContext>()
+    .AddMutationConventions()
+    .AddProjections()
+    .AddFiltering()
+    .AddSorting();
 
 var app = builder.Build();
 
-app.MapGraphQL(); // expone POST /graphql y el IDE Nitro
-
+app.MapGraphQL();
 app.Run();

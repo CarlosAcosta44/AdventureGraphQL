@@ -1,56 +1,60 @@
-﻿using AdventureGraphQL.Api.Data;
+using AdventureGraphQL.Api.Data;
 using AdventureGraphQL.Api.Data.Entities;
 using HotChocolate;
-using HotChocolate.Data;
-using Microsoft.EntityFrameworkCore;
-
-namespace AdventureGraphQL.Api.GraphQL;
+using HotChocolate.Subscriptions;
 
 public class Mutation
 {
-    /// <summary>
-    /// Crea un nuevo producto en AdventureWorks aplicando reglas de negocio.
-    /// </summary>
     public async Task<AddProductPayload> AddProductAsync(
         AddProductInput input,
-        [Service] IDbContextFactory<AdventureWorksContext> factory)
+        AdventureWorksContext context,
+        [Service] ITopicEventSender sender,
+        CancellationToken ct)
     {
-        // 1. Validación manual como pide la guía
         if (input.ListPrice < 0)
-        {
-            throw new GraphQLException(
-                ErrorBuilder.New()
-                    .SetMessage("El precio de lista no puede ser negativo.")
-                    .SetCode("INVALID_PRICE")
-                    .Build());
-        }
+            throw new GraphQLException("El precio no puede ser negativo.");
 
-        // 2. Crear una instancia fresca del contexto usando la fábrica
-        using var context = await factory.CreateDbContextAsync();
-
-        // 3. Mapear el 'Input' (DTO) a la entidad real de la base de datos 'Product'
-        var newProduct = new Product
+        var product = new Product
         {
             Name = input.Name,
             ProductNumber = input.ProductNumber,
             ListPrice = input.ListPrice,
-            ProductSubcategoryId = input.ProductSubcategoryId,
-
-            // Campos requeridos por la base de datos AdventureWorks que no vienen en el input
+            ProductSubcategoryID = input.ProductSubcategoryId,  
             SellStartDate = DateTime.UtcNow,
-            Rowguid = Guid.NewGuid(),
-            ModifiedDate = DateTime.UtcNow
+            ModifiedDate = DateTime.UtcNow,
+            rowguid = Guid.NewGuid()                            
         };
 
-        // 4. Guardar en SQL Server
-        context.Products.Add(newProduct);
-        await context.SaveChangesAsync();
+        context.Products.Add(product);
+        await context.SaveChangesAsync(ct);
 
-        // 5. Retornar el 'Payload' con los datos confirmados y el ID autogenerado
-        return new AddProductPayload(
-            newProduct.ProductId,
-            newProduct.Name,
-            newProduct.ListPrice
-        );
+        var payload = new AddProductPayload(
+            product.ProductID,   // ← corregido
+            product.Name,
+            product.ListPrice);
+
+        await sender.SendAsync(nameof(Subscription.OnProductAdded), payload, ct);
+
+        return payload;
     }
+
+    [Error(typeof(ProductNotFoundException))]
+    public async Task<Product> UpdatePriceAsync(
+        int id, decimal newPrice,
+        AdventureWorksContext context,
+        CancellationToken ct)
+    {
+        var product = await context.Products.FindAsync([id], ct)
+            ?? throw new ProductNotFoundException(id);
+
+        product.ListPrice = newPrice;
+        await context.SaveChangesAsync(ct);
+        return product;
+    }
+}
+
+public class ProductNotFoundException : Exception
+{
+    public ProductNotFoundException(int id)
+        : base($"No existe el producto con id {id}.") { }
 }

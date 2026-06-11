@@ -206,3 +206,5 @@ C:\adso-3278641-4t\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\refin
 C:\adso-3278641-4t\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.pdb
 C:\adso-3278641-4t\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.genruntimeconfig.cache
 C:\adso-3278641-4t\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\ref\AdventureGraphQL.Api.dll
+C:\adso-3278641-4t\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\AdventureGraphQL.Api.sourcelink.json
+C:\adso-3278641-4t\AdventureGraphQL\AdventureGraphQL.Api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

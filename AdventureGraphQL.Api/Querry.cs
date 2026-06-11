@@ -1,6 +1,5 @@
-﻿using AdventureGraphQL.Api.Data;
+using AdventureGraphQL.Api.Data;
 using AdventureGraphQL.Api.Data.Entities;
-using HotChocolate;
 using HotChocolate.Data;
 
 public class Query
@@ -14,7 +13,7 @@ public class Query
         AdventureWorksContext context)
         => context.Products;
 
-    /// <summary>Clientes con sus órdenes (proyección evita N+1).</summary>
+    /// <summary>Clientes con sus órdenes.</summary>
     [UsePaging]
     [UseProjection]
     [UseFiltering]
@@ -27,5 +26,5 @@ public class Query
     [UseProjection]
     public IQueryable<Product> GetProductById(
         int id, AdventureWorksContext context)
-        => context.Products.Where(p => p.ProductId == id);
+        => context.Products.Where(p => p.ProductID == id);  // ← corregido
 }
